@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "name": "offernotes",
+  "modules": {
+    "questions": true,
+    "projects": true,
+    "diary": true
+  },
+  "paths": {
+    "knowledge": "questions/knowledge.md",
+    "posts": "questions/posts.md",
+    "profiles": "profile/projects.json",
+    "diaryState": "diary/lens-state.json",
+    "diaryEntriesDir": "diary/entries",
+    "activity": "meta/activity.json"
+  },
+  "projects": [],
+  "library": {
+    "root": "questions",
+    "defaultReviewable": false,
+    "reviewRules": {
+      "knowledge.md": true
+    }
+  }
+}
